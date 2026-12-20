@@ -78,7 +78,7 @@ R:brgt
 
 CTGP-7
 CTGP7.70.3nx
-8
+1
 test build
 R:blur
 L:ctgp
