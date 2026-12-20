@@ -75,3 +75,11 @@ This will make sure to persist brightness
 after sleep+wake, with an option to toggle
 it to persist even after reboot.
 R:brgt
+
+CTGP-7
+CTGP7.70.3nx
+8
+test build
+R:blur
+L:ctgp
+R:ctgp
