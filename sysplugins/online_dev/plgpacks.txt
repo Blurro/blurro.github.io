@@ -9,6 +9,8 @@ ftpd00000068;ftpd_r.bin
 rbot00000066;rbot_r.bin
 rbot00000066:rbot_l.bin
 brgt00000065;brgt_r.bin
+ctgp0000006F;ctgp_r.bin
+ctgp0000006F:ctgp_l.bin
 ---
 Sysplugin Menu
 ModMenu.0.3nx
