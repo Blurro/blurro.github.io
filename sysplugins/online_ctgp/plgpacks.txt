@@ -1,0 +1,20 @@
+blur0000006A;blur_r.bin
+ctgp0000006F;ctgp_r.bin
+ctgp0000006F:ctgp_l.bin
+---
+Custom CTGP-7
+CTGP7.70.3nx
+10
+Custom CTGP-7 ("CCTGP"??) with some cool
+features such as rainbow shell trails, and
+ONLINE CHEATS!!! ... Actually, only in the
+room code 'haxxorz' private lobby.
+
+The owner of CTGP-7 has been pretty shitty
+so this is being maintained due to that.
+
+Enjoy! This plugin may continue to evolve
+based on future CTGP-7 updates.
+R:blur
+L:ctgp
+R:ctgp

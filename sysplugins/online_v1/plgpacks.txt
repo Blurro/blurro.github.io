@@ -18,7 +18,7 @@ R:MENU
 L:MENU
 
 PlayCoinz
-Playcoinz.10.3nx
+PlayCoinz.10.3nx
 2
 Play Coins with uncapped daily, uncapped
 total, and secrets to earn through walking!
