@@ -1,6 +1,6 @@
 [v1.12]
-Fixed music stutter upon boot caused by
-pausing the mod would make.
+Fixed home music stutter upon boot caused by
+pausing that the mod would make.
 
 Old 3DS browser bugfix:
 - After leaving the Internet Browser, coin

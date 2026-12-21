@@ -1,3 +1,13 @@
+[v1.12]
+Fixed home music stutter upon boot caused by
+pausing that the mod would make.
+
+Old 3DS browser bugfix:
+- After leaving the Internet Browser, coin
+  updates could stop until reboot.
+
+Other minor bugfixes included.
+
 [v1.11]
 Hotfix. Please scroll down to v1.10 changes.
 
